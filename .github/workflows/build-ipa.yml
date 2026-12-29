@@ -1,1 +1,59 @@
-bmFtZTogQnVpbGQgdW5zaWduZWQgSVBBCgpvbjoKICB3b3JrZmxvd19kaXNwYXRjaDoKICBwdXNoOgogICAgYnJhbmNoZXM6IFttYWluLCBtYXN0ZXJdCiAgICBwYXRoczoKICAgICAgLSAiVG9kb0FwcC8qKiIKICAgICAgLSAiVG9kb0FwcC54Y29kZXByb2ovKioiCiAgICAgIC0gIi5naXRodWIvd29ya2Zsb3dzL2J1aWxkLWlwYS55bWwiCgpqb2JzOgogIGJ1aWxkOgogICAgIyDlpoLor6XmoIfnrb7mnKrmnaXooqsgR2l0SHViIOS4i+e6v++8jOaUueaIkCBtYWNvcy1sYXRlc3Qg5Y2z5Y+vCiAgICBydW5zLW9uOiBtYWNvcy0xNQogICAgc3RlcHM6CiAgICAgIC0gbmFtZTogQ2hlY2tvdXQKICAgICAgICB1c2VzOiBhY3Rpb25zL2NoZWNrb3V0QHY0CgogICAgICAtIG5hbWU6IFNob3cgWGNvZGUgdmVyc2lvbgogICAgICAgIHJ1bjogeGNvZGVidWlsZCAtdmVyc2lvbgoKICAgICAgLSBuYW1lOiBBcmNoaXZlICh1bnNpZ25lZCkKICAgICAgICBydW46IHwKICAgICAgICAgIHNldCAtZXVvIHBpcGVmYWlsCiAgICAgICAgICB4Y29kZWJ1aWxkIFwKICAgICAgICAgICAgLXByb2plY3QgVG9kb0FwcC54Y29kZXByb2ogXAogICAgICAgICAgICAtc2NoZW1lIFRvZG9BcHAgXAogICAgICAgICAgICAtY29uZmlndXJhdGlvbiBSZWxlYXNlIFwKICAgICAgICAgICAgLWRlc3RpbmF0aW9uICdnZW5lcmljL3BsYXRmb3JtPWlPUycgXAogICAgICAgICAgICAtYXJjaGl2ZVBhdGggIiRSVU5ORVJfVEVNUC9Ub2RvQXBwLnhjYXJjaGl2ZSIgXAogICAgICAgICAgICAtZGVyaXZlZERhdGFQYXRoICIkUlVOTkVSX1RFTVAvRGVyaXZlZERhdGEiIFwKICAgICAgICAgICAgQ09ERV9TSUdOSU5HX0FMTE9XRUQ9Tk8gXAogICAgICAgICAgICBDT0RFX1NJR05JTkdfUkVRVUlSRUQ9Tk8gXAogICAgICAgICAgICBDT0RFX1NJR05fSURFTlRJVFk9IiIgXAogICAgICAgICAgICBhcmNoaXZlCgogICAgICAtIG5hbWU6IFBhY2thZ2UgSVBBCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgQVBQPSIkUlVOTkVSX1RFTVAvVG9kb0FwcC54Y2FyY2hpdmUvUHJvZHVjdHMvQXBwbGljYXRpb25zL1RvZG9BcHAuYXBwIgogICAgICAgICAgaWYgWyAhIC1kICIkQVBQIiBdOyB0aGVuCiAgICAgICAgICAgIGVjaG8gIuaJvuS4jeWIsOW9kuaho+S6p+eJqTogJEFQUCIKICAgICAgICAgICAgZmluZCAiJFJVTk5FUl9URU1QL1RvZG9BcHAueGNhcmNoaXZlIiAtbWF4ZGVwdGggNCAtdHlwZSBkCiAgICAgICAgICAgIGV4aXQgMQogICAgICAgICAgZmkKICAgICAgICAgIHJtIC1yZiAiJFJVTk5FUl9URU1QL2lwYSIKICAgICAgICAgIG1rZGlyIC1wICIkUlVOTkVSX1RFTVAvaXBhL1BheWxvYWQiCiAgICAgICAgICBjcCAtUiAiJEFQUCIgIiRSVU5ORVJfVEVNUC9pcGEvUGF5bG9hZC8iCiAgICAgICAgICBjZCAiJFJVTk5FUl9URU1QL2lwYSIKICAgICAgICAgIHppcCAtcXJ5ICIkUlVOTkVSX1RFTVAvRGF5VG9kby11bnNpZ25lZC5pcGEiIFBheWxvYWQKICAgICAgICAgIGxzIC1saCAiJFJVTk5FUl9URU1QL0RheVRvZG8tdW5zaWduZWQuaXBhIgoKICAgICAgLSBuYW1lOiBVcGxvYWQgSVBBCiAgICAgICAgdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogRGF5VG9kby11bnNpZ25lZC1pcGEKICAgICAgICAgIHBhdGg6ICR7eyBydW5uZXIudGVtcCB9fS9EYXlUb2RvLXVuc2lnbmVkLmlwYQogICAgICAgICAgaWYtbm8tZmlsZXMtZm91bmQ6IGVycm9yCg==
+name: Build unsigned IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - "TodoApp/**"
+      - "TodoApp.xcodeproj/**"
+      - ".github/workflows/build-ipa.yml"
+
+jobs:
+  build:
+    # 如该标签未来被 GitHub 下线，改成 macos-latest 即可
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: xcodebuild -version
+
+      - name: Archive (unsigned)
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project TodoApp.xcodeproj \
+            -scheme TodoApp \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -archivePath "$RUNNER_TEMP/TodoApp.xcarchive" \
+            -derivedDataPath "$RUNNER_TEMP/DerivedData" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            archive
+
+      - name: Package IPA
+        run: |
+          set -euo pipefail
+          APP="$RUNNER_TEMP/TodoApp.xcarchive/Products/Applications/TodoApp.app"
+          if [ ! -d "$APP" ]; then
+            echo "找不到归档产物: $APP"
+            find "$RUNNER_TEMP/TodoApp.xcarchive" -maxdepth 4 -type d
+            exit 1
+          fi
+          rm -rf "$RUNNER_TEMP/ipa"
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$APP" "$RUNNER_TEMP/ipa/Payload/"
+          cd "$RUNNER_TEMP/ipa"
+          zip -qry "$RUNNER_TEMP/DayTodo-unsigned.ipa" Payload
+          ls -lh "$RUNNER_TEMP/DayTodo-unsigned.ipa"
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: DayTodo-unsigned-ipa
+          path: ${{ runner.temp }}/DayTodo-unsigned.ipa
+          if-no-files-found: error

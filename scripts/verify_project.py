@@ -1,1 +1,109 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLlnKggV2luZG93cyDkuIrog73lgZrnmoTpnZnmgIHoh6rmo4DvvJrmlofku7bpvZDlhajjgIFwYnhwcm9qIOW8leeUqOacieaViOOAgei1hOa6kOS4juW3peS9nOa1geWQiOazleOAgiIiIgppbXBvcnQganNvbgppbXBvcnQgcmUKaW1wb3J0IHN5cwppbXBvcnQgeG1sLmV0cmVlLkVsZW1lbnRUcmVlIGFzIEVUCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKZnJvbSBQSUwgaW1wb3J0IEltYWdlCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudC5wYXJlbnQKUFJPSkVDVF9ESVIgPSBST09UIC8gIlRvZG9BcHAueGNvZGVwcm9qIgpQQlhQUk9KID0gUFJPSkVDVF9ESVIgLyAicHJvamVjdC5wYnhwcm9qIgpTQ0hFTUUgPSBQUk9KRUNUX0RJUiAvICJ4Y3NoYXJlZGRhdGEiIC8gInhjc2NoZW1lcyIgLyAiVG9kb0FwcC54Y3NjaGVtZSIKClNXSUZUX0ZJTEVTID0gWwogICAgIlRvZG9BcHAuc3dpZnQiLAogICAgIlRvZG9JdGVtLnN3aWZ0IiwKICAgICJUb2RvU3RvcmUuc3dpZnQiLAogICAgIlRvZG9MaXN0Vmlldy5zd2lmdCIsCiAgICAiQWRkVG9kb1ZpZXcuc3dpZnQiLApdCgplcnJvcnMgPSBbXQoKCmRlZiBjaGVjayhjb25kLCBtc2cpOgogICAgcHJpbnQoKCJQQVNTICAiIGlmIGNvbmQgZWxzZSAiRkFJTCAgIikgKyBtc2cpCiAgICBpZiBub3QgY29uZDoKICAgICAgICBlcnJvcnMuYXBwZW5kKG1zZykKCgpkZWYgbWFpbigpOgogICAgZm9yIG5hbWUgaW4gU1dJRlRfRklMRVM6CiAgICAgICAgY2hlY2soKFJPT1QgLyAiVG9kb0FwcCIgLyBuYW1lKS5pc19maWxlKCksIGYi5rqQ5paH5Lu25a2Y5ZyoOiB7bmFtZX0iKQoKICAgIHBieCA9IFBCWFBST0oucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpIGlmIFBCWFBST0ouaXNfZmlsZSgpIGVsc2UgIiIKICAgIGNoZWNrKGJvb2wocGJ4KSwgInByb2plY3QucGJ4cHJvaiDlrZjlnKjkuJTpnZ7nqboiKQogICAgY2hlY2socGJ4LmNvdW50KCJ7IikgPT0gcGJ4LmNvdW50KCJ9IiksICJwYnhwcm9qIOiKseaLrOWPt+W5s+ihoSIpCiAgICBjaGVjaygie3siIG5vdCBpbiBwYnggYW5kICJ9fSIgbm90IGluIHBieCwgInBieHByb2og5peg5q6L55WZ5Y2g5L2N56ymIikKCiAgICBpZHMgPSBzZXQocmUuZmluZGFsbChyIlxiWzAtOUEtRl17MjR9XGIiLCBwYngpKQogICAgY2hlY2sobGVuKGlkcykgPj0gMjAsIGYicGJ4cHJvaiDlkKsgMjQg5L2NIFVVSUTvvIh7bGVuKGlkcyl9IOS4qu+8iSIpCiAgICBjaGVjayhhbGwobGVuKGkpID09IDI0IGZvciBpIGluIGlkcyksICLmiYDmnIkgVVVJRCDkuLogMjQg5L2NIikKCiAgICBmb3IgbmFtZSBpbiBTV0lGVF9GSUxFUzoKICAgICAgICBjaGVjayhmIntuYW1lfSBpbiBTb3VyY2VzIiBpbiBwYngsIGYi57yW6K+R5rqQ5YyF5ZCrOiB7bmFtZX0iKQogICAgICAgIGNoZWNrKGYicGF0aCA9IHtuYW1lfTsiIGluIHBieCwgZiLmlofku7blvJXnlKjmjIflkJE6IHtuYW1lfSIpCgogICAgY2hlY2soIkFzc2V0cy54Y2Fzc2V0cyBpbiBSZXNvdXJjZXMiIGluIHBieCwgIui1hOa6kOmYtuauteWMheWQqyBBc3NldHMueGNhc3NldHMiKQogICAgY2hlY2soIklORk9QTElTVF9LRVlfQ0ZCdW5kbGVEaXNwbGF5TmFtZSIgaW4gcGJ4LCAi5bey6K6+572uIEFwcCDmmL7npLrlkI0iKQogICAgY2hlY2soIlBST0RVQ1RfQlVORExFX0lERU5USUZJRVIiIGluIHBieCwgIuW3suiuvue9riBCdW5kbGUgSUQiKQogICAgY2hlY2soJ3Byb2R1Y3RUeXBlID0gImNvbS5hcHBsZS5wcm9kdWN0LXR5cGUuYXBwbGljYXRpb24iOycgaW4gcGJ4LCAi5Lqn54mp57G75Z6L5Li6IGlPUyBBcHAiKQoKICAgICMgQXNzZXRzLnhjYXNzZXRzIOS4i+eahCBKU09OIOmDveiDveino+aekAogICAgZm9yIHBhdGggaW4gKFJPT1QgLyAiVG9kb0FwcCIgLyAiQXNzZXRzLnhjYXNzZXRzIikucmdsb2IoIkNvbnRlbnRzLmpzb24iKToKICAgICAgICB0cnk6CiAgICAgICAgICAgIGpzb24ubG9hZHMocGF0aC5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikpCiAgICAgICAgICAgIGNoZWNrKFRydWUsIGYiSlNPTiDlkIjms5U6IHtwYXRoLm5hbWV9ICh7cGF0aC5wYXJlbnQubmFtZX0pIikKICAgICAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzogICMgbm9xYTogQkxFMDAxCiAgICAgICAgICAgIGNoZWNrKEZhbHNlLCBmIkpTT04g6Z2e5rOVOiB7cGF0aH0gLT4ge2V4Y30iKQoKICAgIGljb24gPSBST09UIC8gIlRvZG9BcHAiIC8gIkFzc2V0cy54Y2Fzc2V0cyIgLyAiQXBwSWNvbi5hcHBpY29uc2V0IiAvICJBcHBJY29uLnBuZyIKICAgIGNoZWNrKGljb24uaXNfZmlsZSgpLCAiQXBwSWNvbi5wbmcg5a2Y5ZyoIikKICAgIGlmIGljb24uaXNfZmlsZSgpOgogICAgICAgIGltZyA9IEltYWdlLm9wZW4oaWNvbikKICAgICAgICBjaGVjayhpbWcuc2l6ZSA9PSAoMTAyNCwgMTAyNCksIGYi5Zu+5qCHIDEwMjR4MTAyNO+8iOWunumZhSB7aW1nLnNpemV977yJIikKICAgICAgICBjaGVjayhpbWcubW9kZSBpbiAoIlJHQiIsICJSR0JBIiksIGYi5Zu+5qCH5qih5byPIHtpbWcubW9kZX0iKQogICAgICAgIGlmIGltZy5tb2RlID09ICJSR0JBIjoKICAgICAgICAgICAgY2hlY2soaW1nLmdldGNoYW5uZWwoIkEiKS5nZXRleHRyZW1hKCkgPT0gKDI1NSwgMjU1KSwgIuWbvuagh+aXoOmAj+aYjuWDj+e0oCIpCgogICAgdHJ5OgogICAgICAgIHRyZWUgPSBFVC5wYXJzZShTQ0hFTUUpCiAgICAgICAgY2hlY2soVHJ1ZSwgIlRvZG9BcHAueGNzY2hlbWUg5piv5ZCI5rOVIFhNTCIpCiAgICAgICAgYmx1ZXByaW50X2lkcyA9IHsKICAgICAgICAgICAgZWwuYXR0cmliLmdldCgiQmx1ZXByaW50SWRlbnRpZmllciIpCiAgICAgICAgICAgIGZvciBlbCBpbiB0cmVlLml0ZXIoKQogICAgICAgICAgICBpZiBlbC5hdHRyaWIuZ2V0KCJCbHVlcHJpbnRJZGVudGlmaWVyIikKICAgICAgICB9CiAgICAgICAgY2hlY2soYmx1ZXByaW50X2lkcy5pc3N1YnNldChpZHMpLCAic2NoZW1lIOeahCBCbHVlcHJpbnRJZGVudGlmaWVyIOWxnuS6juW3peeoiyBJRCIpCiAgICBleGNlcHQgRXhjZXB0aW9uIGFzIGV4YzogICMgbm9xYTogQkxFMDAxCiAgICAgICAgY2hlY2soRmFsc2UsIGYieGNzY2hlbWUg6Kej5p6Q5aSx6LSlOiB7ZXhjfSIpCgogICAgd29ya2Zsb3cgPSBST09UIC8gIi5naXRodWIiIC8gIndvcmtmbG93cyIgLyAiYnVpbGQtaXBhLnltbCIKICAgIGNoZWNrKHdvcmtmbG93LmlzX2ZpbGUoKSwgIkdpdEh1YiBBY3Rpb25zIOW3peS9nOa1geWtmOWcqCIpCiAgICBpZiB3b3JrZmxvdy5pc19maWxlKCk6CiAgICAgICAgdGV4dCA9IHdvcmtmbG93LnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQogICAgICAgIGNoZWNrKCJ4Y29kZWJ1aWxkIiBpbiB0ZXh0IGFuZCAiYXJjaGl2ZSIgaW4gdGV4dCwgIuW3peS9nOa1geWMheWQqyB4Y29kZWJ1aWxkIGFyY2hpdmUiKQogICAgICAgIGNoZWNrKCJDT0RFX1NJR05JTkdfQUxMT1dFRD1OTyIgaW4gdGV4dCwgIuW3peS9nOa1geWFs+mXreS6huetvuWQjSIpCiAgICAgICAgY2hlY2soInVwbG9hZC1hcnRpZmFjdCIgaW4gdGV4dCwgIuW3peS9nOa1geS4iuS8oOS6p+eJqSIpCiAgICAgICAgdHJ5OgogICAgICAgICAgICBpbXBvcnQgeWFtbCAgIyB0eXBlOiBpZ25vcmUKCiAgICAgICAgICAgIGRhdGEgPSB5YW1sLnNhZmVfbG9hZCh0ZXh0KQogICAgICAgICAgICBjaGVjayhpc2luc3RhbmNlKGRhdGEsIGRpY3QpIGFuZCAiam9icyIgaW4gZGF0YSwgIuW3peS9nOa1gSBZQU1MIOWPr+ino+aekOS4lOWQqyBqb2JzIikKICAgICAgICBleGNlcHQgSW1wb3J0RXJyb3I6CiAgICAgICAgICAgIHByaW50KCJTS0lQICBQeVlBTUwg5pyq5a6J6KOF77yM6Lez6L+HIFlBTUwg6Kej5p6QIikKCiAgICBwcmludCgpCiAgICBpZiBlcnJvcnM6CiAgICAgICAgcHJpbnQoZiLlhbEge2xlbihlcnJvcnMpfSDpobnmnKrpgJrov4fvvJoiKQogICAgICAgIGZvciBpdGVtIGluIGVycm9yczoKICAgICAgICAgICAgcHJpbnQoIiAgLSAiICsgaXRlbSkKICAgICAgICBzeXMuZXhpdCgxKQogICAgcHJpbnQoIuWFqOmDqOmdmeaAgeajgOafpemAmui/h++8iOazqOaEj++8muecn+ato+e8luivkeS7jemcgOWcqCBtYWNPUyAvIENJIOS4iuWujOaIkO+8iSIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""在 Windows 上能做的静态自检：文件齐全、pbxproj 引用有效、资源与工作流合法。"""
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parent.parent
+PROJECT_DIR = ROOT / "TodoApp.xcodeproj"
+PBXPROJ = PROJECT_DIR / "project.pbxproj"
+SCHEME = PROJECT_DIR / "xcshareddata" / "xcschemes" / "TodoApp.xcscheme"
+
+SWIFT_FILES = [
+    "TodoApp.swift",
+    "TodoItem.swift",
+    "TodoStore.swift",
+    "TodoListView.swift",
+    "AddTodoView.swift",
+]
+
+errors = []
+
+
+def check(cond, msg):
+    print(("PASS  " if cond else "FAIL  ") + msg)
+    if not cond:
+        errors.append(msg)
+
+
+def main():
+    for name in SWIFT_FILES:
+        check((ROOT / "TodoApp" / name).is_file(), f"源文件存在: {name}")
+
+    pbx = PBXPROJ.read_text(encoding="utf-8") if PBXPROJ.is_file() else ""
+    check(bool(pbx), "project.pbxproj 存在且非空")
+    check(pbx.count("{") == pbx.count("}"), "pbxproj 花括号平衡")
+    check("{{" not in pbx and "}}" not in pbx, "pbxproj 无残留占位符")
+
+    ids = set(re.findall(r"\b[0-9A-F]{24}\b", pbx))
+    check(len(ids) >= 20, f"pbxproj 含 24 位 UUID（{len(ids)} 个）")
+    check(all(len(i) == 24 for i in ids), "所有 UUID 为 24 位")
+
+    for name in SWIFT_FILES:
+        check(f"{name} in Sources" in pbx, f"编译源包含: {name}")
+        check(f"path = {name};" in pbx, f"文件引用指向: {name}")
+
+    check("Assets.xcassets in Resources" in pbx, "资源阶段包含 Assets.xcassets")
+    check("INFOPLIST_KEY_CFBundleDisplayName" in pbx, "已设置 App 显示名")
+    check("PRODUCT_BUNDLE_IDENTIFIER" in pbx, "已设置 Bundle ID")
+    check('productType = "com.apple.product-type.application";' in pbx, "产物类型为 iOS App")
+
+    # Assets.xcassets 下的 JSON 都能解析
+    for path in (ROOT / "TodoApp" / "Assets.xcassets").rglob("Contents.json"):
+        try:
+            json.loads(path.read_text(encoding="utf-8"))
+            check(True, f"JSON 合法: {path.name} ({path.parent.name})")
+        except Exception as exc:  # noqa: BLE001
+            check(False, f"JSON 非法: {path} -> {exc}")
+
+    icon = ROOT / "TodoApp" / "Assets.xcassets" / "AppIcon.appiconset" / "AppIcon.png"
+    check(icon.is_file(), "AppIcon.png 存在")
+    if icon.is_file():
+        img = Image.open(icon)
+        check(img.size == (1024, 1024), f"图标 1024x1024（实际 {img.size}）")
+        check(img.mode in ("RGB", "RGBA"), f"图标模式 {img.mode}")
+        if img.mode == "RGBA":
+            check(img.getchannel("A").getextrema() == (255, 255), "图标无透明像素")
+
+    try:
+        tree = ET.parse(SCHEME)
+        check(True, "TodoApp.xcscheme 是合法 XML")
+        blueprint_ids = {
+            el.attrib.get("BlueprintIdentifier")
+            for el in tree.iter()
+            if el.attrib.get("BlueprintIdentifier")
+        }
+        check(blueprint_ids.issubset(ids), "scheme 的 BlueprintIdentifier 属于工程 ID")
+    except Exception as exc:  # noqa: BLE001
+        check(False, f"xcscheme 解析失败: {exc}")
+
+    workflow = ROOT / ".github" / "workflows" / "build-ipa.yml"
+    check(workflow.is_file(), "GitHub Actions 工作流存在")
+    if workflow.is_file():
+        text = workflow.read_text(encoding="utf-8")
+        check("xcodebuild" in text and "archive" in text, "工作流包含 xcodebuild archive")
+        check("CODE_SIGNING_ALLOWED=NO" in text, "工作流关闭了签名")
+        check("upload-artifact" in text, "工作流上传产物")
+        try:
+            import yaml  # type: ignore
+
+            data = yaml.safe_load(text)
+            check(isinstance(data, dict) and "jobs" in data, "工作流 YAML 可解析且含 jobs")
+        except ImportError:
+            print("SKIP  PyYAML 未安装，跳过 YAML 解析")
+
+    print()
+    if errors:
+        print(f"共 {len(errors)} 项未通过：")
+        for item in errors:
+            print("  - " + item)
+        sys.exit(1)
+    print("全部静态检查通过（注意：真正编译仍需在 macOS / CI 上完成）")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,1 +1,442 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnlJ/miJAgVG9kb0FwcC54Y29kZXByb2ovcHJvamVjdC5wYnhwcm9qIOS4juWFseS6qyBzY2hlbWXjgIIKCuaJi+WGmSAyNCDkvY3lr7nosaEgVVVJRCDlvojlrrnmmJPlh7rplJnvvIzmiYDku6Xpm4bkuK3lnKjov5nph4znlJ/miJDvvIzmlLnlt6XnqIvnu5PmnoTml7bph43ot5HmnKzohJrmnKzljbPlj6/jgIIKIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50ClBST0pFQ1RfRElSID0gUk9PVCAvICJUb2RvQXBwLnhjb2RlcHJvaiIKU0NIRU1FX0RJUiA9IFBST0pFQ1RfRElSIC8gInhjc2hhcmVkZGF0YSIgLyAieGNzY2hlbWVzIgoKRElTUExBWV9OQU1FID0gIuS7iuaXpeW+heWKniIKQlVORExFX0lEID0gImNvbS5kYXl0b2RvLmFwcCIKREVQTE9ZTUVOVF9UQVJHRVQgPSAiMTYuMCIKCgpkZWYgdWlkKGdyb3VwOiBpbnQsIG46IGludCkgLT4gc3RyOgogICAgIiIiMiDkvY3nu4Tlj7cgKyAyMiDkvY3luo/lj7fvvIznuq/ljYHlha3ov5vliLYgMjQg5L2N77yM5LiOIFhjb2RlIOeUn+aIkOeahCBVVUlEIOW9ouW8j+S4gOiHtOOAgiIiIgogICAgcmV0dXJuIGYie2dyb3VwOjAyWH17bjowMjJYfSIKCgpJRCA9IHsKICAgICJQUk9KRUNUIjogdWlkKDEsIDEpLAogICAgIlRBUkdFVCI6IHVpZCgyLCAxKSwKICAgICJBUFBfUkVGIjogdWlkKDMsIDEpLAogICAgIkdSUF9NQUlOIjogdWlkKDQsIDEpLAogICAgIkdSUF9TUkMiOiB1aWQoNCwgMiksCiAgICAiR1JQX1BST0RVQ1RTIjogdWlkKDQsIDMpLAogICAgIkZSX0FQUCI6IHVpZCg1LCAxKSwKICAgICJGUl9NT0RFTCI6IHVpZCg1LCAyKSwKICAgICJGUl9TVE9SRSI6IHVpZCg1LCAzKSwKICAgICJGUl9MSVNUIjogdWlkKDUsIDQpLAogICAgIkZSX0FERCI6IHVpZCg1LCA1KSwKICAgICJGUl9BU1NFVFMiOiB1aWQoNSwgNiksCiAgICAiQkZfQVBQIjogdWlkKDYsIDEpLAogICAgIkJGX01PREVMIjogdWlkKDYsIDIpLAogICAgIkJGX1NUT1JFIjogdWlkKDYsIDMpLAogICAgIkJGX0xJU1QiOiB1aWQoNiwgNCksCiAgICAiQkZfQUREIjogdWlkKDYsIDUpLAogICAgIkJGX0FTU0VUUyI6IHVpZCg2LCA2KSwKICAgICJQSF9TT1VSQ0VTIjogdWlkKDcsIDEpLAogICAgIlBIX0ZSQU1FV09SS1MiOiB1aWQoNywgMiksCiAgICAiUEhfUkVTT1VSQ0VTIjogdWlkKDcsIDMpLAogICAgIkNGR19MSVNUX1BST0pFQ1QiOiB1aWQoOCwgMSksCiAgICAiQ0ZHX0xJU1RfVEFSR0VUIjogdWlkKDgsIDIpLAogICAgIkNGR19QUk9KRUNUX0RFQlVHIjogdWlkKDksIDEpLAogICAgIkNGR19QUk9KRUNUX1JFTEVBU0UiOiB1aWQoOSwgMiksCiAgICAiQ0ZHX1RBUkdFVF9ERUJVRyI6IHVpZCg5LCAzKSwKICAgICJDRkdfVEFSR0VUX1JFTEVBU0UiOiB1aWQoOSwgNCksCn0KClBCWFBST0ogPSAiIiIvLyAhJCpVVEY4KiQhCnsKCWFyY2hpdmVWZXJzaW9uID0gMTsKCWNsYXNzZXMgPSB7Cgl9OwoJb2JqZWN0VmVyc2lvbiA9IDU2OwoJb2JqZWN0cyA9IHsKCi8qIEJlZ2luIFBCWEJ1aWxkRmlsZSBzZWN0aW9uICovCgkJe3tCRl9BUFB9fSAvKiBUb2RvQXBwLnN3aWZ0IGluIFNvdXJjZXMgKi8gPSB7aXNhID0gUEJYQnVpbGRGaWxlOyBmaWxlUmVmID0ge3tGUl9BUFB9fSAvKiBUb2RvQXBwLnN3aWZ0ICovOyB9OwoJCXt7QkZfTU9ERUx9fSAvKiBUb2RvSXRlbS5zd2lmdCBpbiBTb3VyY2VzICovID0ge2lzYSA9IFBCWEJ1aWxkRmlsZTsgZmlsZVJlZiA9IHt7RlJfTU9ERUx9fSAvKiBUb2RvSXRlbS5zd2lmdCAqLzsgfTsKCQl7e0JGX1NUT1JFfX0gLyogVG9kb1N0b3JlLnN3aWZ0IGluIFNvdXJjZXMgKi8gPSB7aXNhID0gUEJYQnVpbGRGaWxlOyBmaWxlUmVmID0ge3tGUl9TVE9SRX19IC8qIFRvZG9TdG9yZS5zd2lmdCAqLzsgfTsKCQl7e0JGX0xJU1R9fSAvKiBUb2RvTGlzdFZpZXcuc3dpZnQgaW4gU291cmNlcyAqLyA9IHtpc2EgPSBQQlhCdWlsZEZpbGU7IGZpbGVSZWYgPSB7e0ZSX0xJU1R9fSAvKiBUb2RvTGlzdFZpZXcuc3dpZnQgKi87IH07CgkJe3tCRl9BRER9fSAvKiBBZGRUb2RvVmlldy5zd2lmdCBpbiBTb3VyY2VzICovID0ge2lzYSA9IFBCWEJ1aWxkRmlsZTsgZmlsZVJlZiA9IHt7RlJfQUREfX0gLyogQWRkVG9kb1ZpZXcuc3dpZnQgKi87IH07CgkJe3tCRl9BU1NFVFN9fSAvKiBBc3NldHMueGNhc3NldHMgaW4gUmVzb3VyY2VzICovID0ge2lzYSA9IFBCWEJ1aWxkRmlsZTsgZmlsZVJlZiA9IHt7RlJfQVNTRVRTfX0gLyogQXNzZXRzLnhjYXNzZXRzICovOyB9OwovKiBFbmQgUEJYQnVpbGRGaWxlIHNlY3Rpb24gKi8KCi8qIEJlZ2luIFBCWEZpbGVSZWZlcmVuY2Ugc2VjdGlvbiAqLwoJCXt7QVBQX1JFRn19IC8qIFRvZG9BcHAuYXBwICovID0ge2lzYSA9IFBCWEZpbGVSZWZlcmVuY2U7IGV4cGxpY2l0RmlsZVR5cGUgPSB3cmFwcGVyLmFwcGxpY2F0aW9uOyBpbmNsdWRlSW5JbmRleCA9IDA7IHBhdGggPSBUb2RvQXBwLmFwcDsgc291cmNlVHJlZSA9IEJVSUxUX1BST0RVQ1RTX0RJUjsgfTsKCQl7e0ZSX0FQUH19IC8qIFRvZG9BcHAuc3dpZnQgKi8gPSB7aXNhID0gUEJYRmlsZVJlZmVyZW5jZTsgbGFzdEtub3duRmlsZVR5cGUgPSBzb3VyY2Vjb2RlLnN3aWZ0OyBwYXRoID0gVG9kb0FwcC5zd2lmdDsgc291cmNlVHJlZSA9ICI8Z3JvdXA+IjsgfTsKCQl7e0ZSX01PREVMfX0gLyogVG9kb0l0ZW0uc3dpZnQgKi8gPSB7aXNhID0gUEJYRmlsZVJlZmVyZW5jZTsgbGFzdEtub3duRmlsZVR5cGUgPSBzb3VyY2Vjb2RlLnN3aWZ0OyBwYXRoID0gVG9kb0l0ZW0uc3dpZnQ7IHNvdXJjZVRyZWUgPSAiPGdyb3VwPiI7IH07CgkJe3tGUl9TVE9SRX19IC8qIFRvZG9TdG9yZS5zd2lmdCAqLyA9IHtpc2EgPSBQQlhGaWxlUmVmZXJlbmNlOyBsYXN0S25vd25GaWxlVHlwZSA9IHNvdXJjZWNvZGUuc3dpZnQ7IHBhdGggPSBUb2RvU3RvcmUuc3dpZnQ7IHNvdXJjZVRyZWUgPSAiPGdyb3VwPiI7IH07CgkJe3tGUl9MSVNUfX0gLyogVG9kb0xpc3RWaWV3LnN3aWZ0ICovID0ge2lzYSA9IFBCWEZpbGVSZWZlcmVuY2U7IGxhc3RLbm93bkZpbGVUeXBlID0gc291cmNlY29kZS5zd2lmdDsgcGF0aCA9IFRvZG9MaXN0Vmlldy5zd2lmdDsgc291cmNlVHJlZSA9ICI8Z3JvdXA+IjsgfTsKCQl7e0ZSX0FERH19IC8qIEFkZFRvZG9WaWV3LnN3aWZ0ICovID0ge2lzYSA9IFBCWEZpbGVSZWZlcmVuY2U7IGxhc3RLbm93bkZpbGVUeXBlID0gc291cmNlY29kZS5zd2lmdDsgcGF0aCA9IEFkZFRvZG9WaWV3LnN3aWZ0OyBzb3VyY2VUcmVlID0gIjxncm91cD4iOyB9OwoJCXt7RlJfQVNTRVRTfX0gLyogQXNzZXRzLnhjYXNzZXRzICovID0ge2lzYSA9IFBCWEZpbGVSZWZlcmVuY2U7IGxhc3RLbm93bkZpbGVUeXBlID0gZm9sZGVyLmFzc2V0Y2F0YWxvZzsgcGF0aCA9IEFzc2V0cy54Y2Fzc2V0czsgc291cmNlVHJlZSA9ICI8Z3JvdXA+IjsgfTsKLyogRW5kIFBCWEZpbGVSZWZlcmVuY2Ugc2VjdGlvbiAqLwoKLyogQmVnaW4gUEJYRnJhbWV3b3Jrc0J1aWxkUGhhc2Ugc2VjdGlvbiAqLwoJCXt7UEhfRlJBTUVXT1JLU319IC8qIEZyYW1ld29ya3MgKi8gPSB7CgkJCWlzYSA9IFBCWEZyYW1ld29ya3NCdWlsZFBoYXNlOwoJCQlidWlsZEFjdGlvbk1hc2sgPSAyMTQ3NDgzNjQ3OwoJCQlmaWxlcyA9ICgKCQkJKTsKCQkJcnVuT25seUZvckRlcGxveW1lbnRQb3N0cHJvY2Vzc2luZyA9IDA7CgkJfTsKLyogRW5kIFBCWEZyYW1ld29ya3NCdWlsZFBoYXNlIHNlY3Rpb24gKi8KCi8qIEJlZ2luIFBCWEdyb3VwIHNlY3Rpb24gKi8KCQl7e0dSUF9NQUlOfX0gPSB7CgkJCWlzYSA9IFBCWEdyb3VwOwoJCQljaGlsZHJlbiA9ICgKCQkJCXt7R1JQX1NSQ319IC8qIFRvZG9BcHAgKi8sCgkJCQl7e0dSUF9QUk9EVUNUU319IC8qIFByb2R1Y3RzICovLAoJCQkpOwoJCQlzb3VyY2VUcmVlID0gIjxncm91cD4iOwoJCX07CgkJe3tHUlBfU1JDfX0gLyogVG9kb0FwcCAqLyA9IHsKCQkJaXNhID0gUEJYR3JvdXA7CgkJCWNoaWxkcmVuID0gKAoJCQkJe3tGUl9BUFB9fSAvKiBUb2RvQXBwLnN3aWZ0ICovLAoJCQkJe3tGUl9NT0RFTH19IC8qIFRvZG9JdGVtLnN3aWZ0ICovLAoJCQkJe3tGUl9TVE9SRX19IC8qIFRvZG9TdG9yZS5zd2lmdCAqLywKCQkJCXt7RlJfTElTVH19IC8qIFRvZG9MaXN0Vmlldy5zd2lmdCAqLywKCQkJCXt7RlJfQUREfX0gLyogQWRkVG9kb1ZpZXcuc3dpZnQgKi8sCgkJCQl7e0ZSX0FTU0VUU319IC8qIEFzc2V0cy54Y2Fzc2V0cyAqLywKCQkJKTsKCQkJcGF0aCA9IFRvZG9BcHA7CgkJCXNvdXJjZVRyZWUgPSAiPGdyb3VwPiI7CgkJfTsKCQl7e0dSUF9QUk9EVUNUU319IC8qIFByb2R1Y3RzICovID0gewoJCQlpc2EgPSBQQlhHcm91cDsKCQkJY2hpbGRyZW4gPSAoCgkJCQl7e0FQUF9SRUZ9fSAvKiBUb2RvQXBwLmFwcCAqLywKCQkJKTsKCQkJbmFtZSA9IFByb2R1Y3RzOwoJCQlzb3VyY2VUcmVlID0gIjxncm91cD4iOwoJCX07Ci8qIEVuZCBQQlhHcm91cCBzZWN0aW9uICovCgovKiBCZWdpbiBQQlhOYXRpdmVUYXJnZXQgc2VjdGlvbiAqLwoJCXt7VEFSR0VUfX0gLyogVG9kb0FwcCAqLyA9IHsKCQkJaXNhID0gUEJYTmF0aXZlVGFyZ2V0OwoJCQlidWlsZENvbmZpZ3VyYXRpb25MaXN0ID0ge3tDRkdfTElTVF9UQVJHRVR9fSAvKiBCdWlsZCBjb25maWd1cmF0aW9uIGxpc3QgZm9yIFBCWE5hdGl2ZVRhcmdldCAiVG9kb0FwcCIgKi87CgkJCWJ1aWxkUGhhc2VzID0gKAoJCQkJe3tQSF9TT1VSQ0VTfX0gLyogU291cmNlcyAqLywKCQkJCXt7UEhfRlJBTUVXT1JLU319IC8qIEZyYW1ld29ya3MgKi8sCgkJCQl7e1BIX1JFU09VUkNFU319IC8qIFJlc291cmNlcyAqLywKCQkJKTsKCQkJYnVpbGRSdWxlcyA9ICgKCQkJKTsKCQkJZGVwZW5kZW5jaWVzID0gKAoJCQkpOwoJCQluYW1lID0gVG9kb0FwcDsKCQkJcHJvZHVjdE5hbWUgPSBUb2RvQXBwOwoJCQlwcm9kdWN0UmVmZXJlbmNlID0ge3tBUFBfUkVGfX0gLyogVG9kb0FwcC5hcHAgKi87CgkJCXByb2R1Y3RUeXBlID0gImNvbS5hcHBsZS5wcm9kdWN0LXR5cGUuYXBwbGljYXRpb24iOwoJCX07Ci8qIEVuZCBQQlhOYXRpdmVUYXJnZXQgc2VjdGlvbiAqLwoKLyogQmVnaW4gUEJYUHJvamVjdCBzZWN0aW9uICovCgkJe3tQUk9KRUNUfX0gLyogUHJvamVjdCBvYmplY3QgKi8gPSB7CgkJCWlzYSA9IFBCWFByb2plY3Q7CgkJCWF0dHJpYnV0ZXMgPSB7CgkJCQlCdWlsZEluZGVwZW5kZW50VGFyZ2V0c0luUGFyYWxsZWwgPSAxOwoJCQkJTGFzdFN3aWZ0VXBkYXRlQ2hlY2sgPSAxNTAwOwoJCQkJTGFzdFVwZ3JhZGVDaGVjayA9IDE1MDA7CgkJCQlUYXJnZXRBdHRyaWJ1dGVzID0gewoJCQkJCXt7VEFSR0VUfX0gPSB7CgkJCQkJCUNyZWF0ZWRPblRvb2xzVmVyc2lvbiA9IDE1LjA7CgkJCQkJfTsKCQkJCX07CgkJCX07CgkJCWJ1aWxkQ29uZmlndXJhdGlvbkxpc3QgPSB7e0NGR19MSVNUX1BST0pFQ1R9fSAvKiBCdWlsZCBjb25maWd1cmF0aW9uIGxpc3QgZm9yIFBCWFByb2plY3QgIlRvZG9BcHAiICovOwoJCQljb21wYXRpYmlsaXR5VmVyc2lvbiA9ICJYY29kZSAxNC4wIjsKCQkJZGV2ZWxvcG1lbnRSZWdpb24gPSBlbjsKCQkJaGFzU2Nhbm5lZEZvckVuY29kaW5ncyA9IDA7CgkJCWtub3duUmVnaW9ucyA9ICgKCQkJCWVuLAoJCQkJQmFzZSwKCQkJKTsKCQkJbWFpbkdyb3VwID0ge3tHUlBfTUFJTn19OwoJCQlwcm9kdWN0UmVmR3JvdXAgPSB7e0dSUF9QUk9EVUNUU319IC8qIFByb2R1Y3RzICovOwoJCQlwcm9qZWN0RGlyUGF0aCA9ICIiOwoJCQlwcm9qZWN0Um9vdCA9ICIiOwoJCQl0YXJnZXRzID0gKAoJCQkJe3tUQVJHRVR9fSAvKiBUb2RvQXBwICovLAoJCQkpOwoJCX07Ci8qIEVuZCBQQlhQcm9qZWN0IHNlY3Rpb24gKi8KCi8qIEJlZ2luIFBCWFJlc291cmNlc0J1aWxkUGhhc2Ugc2VjdGlvbiAqLwoJCXt7UEhfUkVTT1VSQ0VTfX0gLyogUmVzb3VyY2VzICovID0gewoJCQlpc2EgPSBQQlhSZXNvdXJjZXNCdWlsZFBoYXNlOwoJCQlidWlsZEFjdGlvbk1hc2sgPSAyMTQ3NDgzNjQ3OwoJCQlmaWxlcyA9ICgKCQkJCXt7QkZfQVNTRVRTfX0gLyogQXNzZXRzLnhjYXNzZXRzIGluIFJlc291cmNlcyAqLywKCQkJKTsKCQkJcnVuT25seUZvckRlcGxveW1lbnRQb3N0cHJvY2Vzc2luZyA9IDA7CgkJfTsKLyogRW5kIFBCWFJlc291cmNlc0J1aWxkUGhhc2Ugc2VjdGlvbiAqLwoKLyogQmVnaW4gUEJYU291cmNlc0J1aWxkUGhhc2Ugc2VjdGlvbiAqLwoJCXt7UEhfU09VUkNFU319IC8qIFNvdXJjZXMgKi8gPSB7CgkJCWlzYSA9IFBCWFNvdXJjZXNCdWlsZFBoYXNlOwoJCQlidWlsZEFjdGlvbk1hc2sgPSAyMTQ3NDgzNjQ3OwoJCQlmaWxlcyA9ICgKCQkJCXt7QkZfQVBQfX0gLyogVG9kb0FwcC5zd2lmdCBpbiBTb3VyY2VzICovLAoJCQkJe3tCRl9NT0RFTH19IC8qIFRvZG9JdGVtLnN3aWZ0IGluIFNvdXJjZXMgKi8sCgkJCQl7e0JGX1NUT1JFfX0gLyogVG9kb1N0b3JlLnN3aWZ0IGluIFNvdXJjZXMgKi8sCgkJCQl7e0JGX0xJU1R9fSAvKiBUb2RvTGlzdFZpZXcuc3dpZnQgaW4gU291cmNlcyAqLywKCQkJCXt7QkZfQUREfX0gLyogQWRkVG9kb1ZpZXcuc3dpZnQgaW4gU291cmNlcyAqLywKCQkJKTsKCQkJcnVuT25seUZvckRlcGxveW1lbnRQb3N0cHJvY2Vzc2luZyA9IDA7CgkJfTsKLyogRW5kIFBCWFNvdXJjZXNCdWlsZFBoYXNlIHNlY3Rpb24gKi8KCi8qIEJlZ2luIFhDQnVpbGRDb25maWd1cmF0aW9uIHNlY3Rpb24gKi8KCQl7e0NGR19QUk9KRUNUX0RFQlVHfX0gLyogRGVidWcgKi8gPSB7CgkJCWlzYSA9IFhDQnVpbGRDb25maWd1cmF0aW9uOwoJCQlidWlsZFNldHRpbmdzID0gewoJCQkJQUxXQVlTX1NFQVJDSF9VU0VSX1BBVEhTID0gTk87CgkJCQlDTEFOR19FTkFCTEVfTU9EVUxFUyA9IFlFUzsKCQkJCUNMQU5HX0VOQUJMRV9PQkpDX0FSQyA9IFlFUzsKCQkJCUNPUFlfUEhBU0VfU1RSSVAgPSBOTzsKCQkJCURFQlVHX0lORk9STUFUSU9OX0ZPUk1BVCA9IGR3YXJmOwoJCQkJRU5BQkxFX1NUUklDVF9PQkpDX01TR1NFTkQgPSBZRVM7CgkJCQlFTkFCTEVfVEVTVEFCSUxJVFkgPSBZRVM7CgkJCQlHQ0NfQ19MQU5HVUFHRV9TVEFOREFSRCA9IGdudTE3OwoJCQkJR0NDX05PX0NPTU1PTl9CTE9DS1MgPSBZRVM7CgkJCQlHQ0NfT1BUSU1JWkFUSU9OX0xFVkVMID0gMDsKCQkJCUdDQ19QUkVQUk9DRVNTT1JfREVGSU5JVElPTlMgPSAoCgkJCQkJIkRFQlVHPTEiLAoJCQkJCSIkKGluaGVyaXRlZCkiLAoJCQkJKTsKCQkJCUlQSE9ORU9TX0RFUExPWU1FTlRfVEFSR0VUID0ge3tERVBMT1lNRU5UX1RBUkdFVH19OwoJCQkJTVRMX0VOQUJMRV9ERUJVR19JTkZPID0gSU5DTFVERV9TT1VSQ0U7CgkJCQlNVExfRkFTVF9NQVRIID0gWUVTOwoJCQkJT05MWV9BQ1RJVkVfQVJDSCA9IFlFUzsKCQkJCVNES1JPT1QgPSBpcGhvbmVvczsKCQkJCVNXSUZUX0FDVElWRV9DT01QSUxBVElPTl9DT05ESVRJT05TID0gREVCVUc7CgkJCQlTV0lGVF9PUFRJTUlaQVRJT05fTEVWRUwgPSAiLU9ub25lIjsKCQkJCVNXSUZUX1ZFUlNJT04gPSA1LjA7CgkJCX07CgkJCW5hbWUgPSBEZWJ1ZzsKCQl9OwoJCXt7Q0ZHX1BST0pFQ1RfUkVMRUFTRX19IC8qIFJlbGVhc2UgKi8gPSB7CgkJCWlzYSA9IFhDQnVpbGRDb25maWd1cmF0aW9uOwoJCQlidWlsZFNldHRpbmdzID0gewoJCQkJQUxXQVlTX1NFQVJDSF9VU0VSX1BBVEhTID0gTk87CgkJCQlDTEFOR19FTkFCTEVfTU9EVUxFUyA9IFlFUzsKCQkJCUNMQU5HX0VOQUJMRV9PQkpDX0FSQyA9IFlFUzsKCQkJCUNPUFlfUEhBU0VfU1RSSVAgPSBOTzsKCQkJCURFQlVHX0lORk9STUFUSU9OX0ZPUk1BVCA9ICJkd2FyZi13aXRoLWRzeW0iOwoJCQkJRU5BQkxFX05TX0FTU0VSVElPTlMgPSBOTzsKCQkJCUVOQUJMRV9TVFJJQ1RfT0JKQ19NU0dTRU5EID0gWUVTOwoJCQkJR0NDX0NfTEFOR1VBR0VfU1RBTkRBUkQgPSBnbnUxNzsKCQkJCUdDQ19OT19DT01NT05fQkxPQ0tTID0gWUVTOwoJCQkJSVBIT05FT1NfREVQTE9ZTUVOVF9UQVJHRVQgPSB7e0RFUExPWU1FTlRfVEFSR0VUfX07CgkJCQlNVExfRU5BQkxFX0RFQlVHX0lORk8gPSBOTzsKCQkJCU1UTF9GQVNUX01BVEggPSBZRVM7CgkJCQlTREtST09UID0gaXBob25lb3M7CgkJCQlTV0lGVF9DT01QSUxBVElPTl9NT0RFID0gd2hvbGVtb2R1bGU7CgkJCQlTV0lGVF9WRVJTSU9OID0gNS4wOwoJCQkJVkFMSURBVEVfUFJPRFVDVCA9IFlFUzsKCQkJfTsKCQkJbmFtZSA9IFJlbGVhc2U7CgkJfTsKCQl7e0NGR19UQVJHRVRfREVCVUd9fSAvKiBEZWJ1ZyAqLyA9IHsKCQkJaXNhID0gWENCdWlsZENvbmZpZ3VyYXRpb247CgkJCWJ1aWxkU2V0dGluZ3MgPSB7CgkJCQlBU1NFVENBVEFMT0dfQ09NUElMRVJfQVBQSUNPTl9OQU1FID0gQXBwSWNvbjsKCQkJCUFTU0VUQ0FUQUxPR19DT01QSUxFUl9HTE9CQUxfQUNDRU5UX0NPTE9SX05BTUUgPSBBY2NlbnRDb2xvcjsKCQkJCUNPREVfU0lHTl9TVFlMRSA9IEF1dG9tYXRpYzsKCQkJCUNVUlJFTlRfUFJPSkVDVF9WRVJTSU9OID0gMTsKCQkJCUVOQUJMRV9QUkVWSUVXUyA9IFlFUzsKCQkJCUdFTkVSQVRFX0lORk9QTElTVF9GSUxFID0gWUVTOwoJCQkJSU5GT1BMSVNUX0tFWV9DRkJ1bmRsZURpc3BsYXlOYW1lID0gInt7RElTUExBWV9OQU1FfX0iOwoJCQkJSU5GT1BMSVNUX0tFWV9VSUFwcGxpY2F0aW9uU2NlbmVNYW5pZmVzdF9HZW5lcmF0aW9uID0gWUVTOwoJCQkJSU5GT1BMSVNUX0tFWV9VSUFwcGxpY2F0aW9uU3VwcG9ydHNJbmRpcmVjdElucHV0RXZlbnRzID0gWUVTOwoJCQkJSU5GT1BMSVNUX0tFWV9VSUxhdW5jaFNjcmVlbl9HZW5lcmF0aW9uID0gWUVTOwoJCQkJSU5GT1BMSVNUX0tFWV9VSVN1cHBvcnRlZEludGVyZmFjZU9yaWVudGF0aW9ucyA9ICJVSUludGVyZmFjZU9yaWVudGF0aW9uUG9ydHJhaXQiOwoJCQkJTERfUlVOUEFUSF9TRUFSQ0hfUEFUSFMgPSAoCgkJCQkJIiQoaW5oZXJpdGVkKSIsCgkJCQkJIkBleGVjdXRhYmxlX3BhdGgvRnJhbWV3b3JrcyIsCgkJCQkpOwoJCQkJTUFSS0VUSU5HX1ZFUlNJT04gPSAxLjA7CgkJCQlQUk9EVUNUX0JVTkRMRV9JREVOVElGSUVSID0ge3tCVU5ETEVfSUR9fTsKCQkJCVBST0RVQ1RfTkFNRSA9ICIkKFRBUkdFVF9OQU1FKSI7CgkJCQlTV0lGVF9FTUlUX0xPQ19TVFJJTkdTID0gWUVTOwoJCQkJU1dJRlRfVkVSU0lPTiA9IDUuMDsKCQkJCVRBUkdFVEVEX0RFVklDRV9GQU1JTFkgPSAxOwoJCQl9OwoJCQluYW1lID0gRGVidWc7CgkJfTsKCQl7e0NGR19UQVJHRVRfUkVMRUFTRX19IC8qIFJlbGVhc2UgKi8gPSB7CgkJCWlzYSA9IFhDQnVpbGRDb25maWd1cmF0aW9uOwoJCQlidWlsZFNldHRpbmdzID0gewoJCQkJQVNTRVRDQVRBTE9HX0NPTVBJTEVSX0FQUElDT05fTkFNRSA9IEFwcEljb247CgkJCQlBU1NFVENBVEFMT0dfQ09NUElMRVJfR0xPQkFMX0FDQ0VOVF9DT0xPUl9OQU1FID0gQWNjZW50Q29sb3I7CgkJCQlDT0RFX1NJR05fU1RZTEUgPSBBdXRvbWF0aWM7CgkJCQlDVVJSRU5UX1BST0pFQ1RfVkVSU0lPTiA9IDE7CgkJCQlFTkFCTEVfUFJFVklFV1MgPSBZRVM7CgkJCQlHRU5FUkFURV9JTkZPUExJU1RfRklMRSA9IFlFUzsKCQkJCUlORk9QTElTVF9LRVlfQ0ZCdW5kbGVEaXNwbGF5TmFtZSA9ICJ7e0RJU1BMQVlfTkFNRX19IjsKCQkJCUlORk9QTElTVF9LRVlfVUlBcHBsaWNhdGlvblNjZW5lTWFuaWZlc3RfR2VuZXJhdGlvbiA9IFlFUzsKCQkJCUlORk9QTElTVF9LRVlfVUlBcHBsaWNhdGlvblN1cHBvcnRzSW5kaXJlY3RJbnB1dEV2ZW50cyA9IFlFUzsKCQkJCUlORk9QTElTVF9LRVlfVUlMYXVuY2hTY3JlZW5fR2VuZXJhdGlvbiA9IFlFUzsKCQkJCUlORk9QTElTVF9LRVlfVUlTdXBwb3J0ZWRJbnRlcmZhY2VPcmllbnRhdGlvbnMgPSAiVUlJbnRlcmZhY2VPcmllbnRhdGlvblBvcnRyYWl0IjsKCQkJCUxEX1JVTlBBVEhfU0VBUkNIX1BBVEhTID0gKAoJCQkJCSIkKGluaGVyaXRlZCkiLAoJCQkJCSJAZXhlY3V0YWJsZV9wYXRoL0ZyYW1ld29ya3MiLAoJCQkJKTsKCQkJCU1BUktFVElOR19WRVJTSU9OID0gMS4wOwoJCQkJUFJPRFVDVF9CVU5ETEVfSURFTlRJRklFUiA9IHt7QlVORExFX0lEfX07CgkJCQlQUk9EVUNUX05BTUUgPSAiJChUQVJHRVRfTkFNRSkiOwoJCQkJU1dJRlRfRU1JVF9MT0NfU1RSSU5HUyA9IFlFUzsKCQkJCVNXSUZUX1ZFUlNJT04gPSA1LjA7CgkJCQlUQVJHRVRFRF9ERVZJQ0VfRkFNSUxZID0gMTsKCQkJfTsKCQkJbmFtZSA9IFJlbGVhc2U7CgkJfTsKLyogRW5kIFhDQnVpbGRDb25maWd1cmF0aW9uIHNlY3Rpb24gKi8KCi8qIEJlZ2luIFhDQ29uZmlndXJhdGlvbkxpc3Qgc2VjdGlvbiAqLwoJCXt7Q0ZHX0xJU1RfUFJPSkVDVH19IC8qIEJ1aWxkIGNvbmZpZ3VyYXRpb24gbGlzdCBmb3IgUEJYUHJvamVjdCAiVG9kb0FwcCIgKi8gPSB7CgkJCWlzYSA9IFhDQ29uZmlndXJhdGlvbkxpc3Q7CgkJCWJ1aWxkQ29uZmlndXJhdGlvbnMgPSAoCgkJCQl7e0NGR19QUk9KRUNUX0RFQlVHfX0gLyogRGVidWcgKi8sCgkJCQl7e0NGR19QUk9KRUNUX1JFTEVBU0V9fSAvKiBSZWxlYXNlICovLAoJCQkpOwoJCQlkZWZhdWx0Q29uZmlndXJhdGlvbklzVmlzaWJsZSA9IDA7CgkJCWRlZmF1bHRDb25maWd1cmF0aW9uTmFtZSA9IFJlbGVhc2U7CgkJfTsKCQl7e0NGR19MSVNUX1RBUkdFVH19IC8qIEJ1aWxkIGNvbmZpZ3VyYXRpb24gbGlzdCBmb3IgUEJYTmF0aXZlVGFyZ2V0ICJUb2RvQXBwIiAqLyA9IHsKCQkJaXNhID0gWENDb25maWd1cmF0aW9uTGlzdDsKCQkJYnVpbGRDb25maWd1cmF0aW9ucyA9ICgKCQkJCXt7Q0ZHX1RBUkdFVF9ERUJVR319IC8qIERlYnVnICovLAoJCQkJe3tDRkdfVEFSR0VUX1JFTEVBU0V9fSAvKiBSZWxlYXNlICovLAoJCQkpOwoJCQlkZWZhdWx0Q29uZmlndXJhdGlvbklzVmlzaWJsZSA9IDA7CgkJCWRlZmF1bHRDb25maWd1cmF0aW9uTmFtZSA9IFJlbGVhc2U7CgkJfTsKLyogRW5kIFhDQ29uZmlndXJhdGlvbkxpc3Qgc2VjdGlvbiAqLwoJfTsKCXJvb3RPYmplY3QgPSB7e1BST0pFQ1R9fSAvKiBQcm9qZWN0IG9iamVjdCAqLzsKfQoiIiIKClNDSEVNRSA9ICIiIjw/eG1sIHZlcnNpb249IjEuMCIgZW5jb2Rpbmc9IlVURi04Ij8+CjxTY2hlbWUKICAgTGFzdFVwZ3JhZGVWZXJzaW9uID0gIjE1MDAiCiAgIHZlcnNpb24gPSAiMS43Ij4KICAgPEJ1aWxkQWN0aW9uCiAgICAgIHBhcmFsbGVsaXplQnVpbGRhYmxlcyA9ICJZRVMiCiAgICAgIGJ1aWxkSW1wbGljaXREZXBlbmRlbmNpZXMgPSAiWUVTIj4KICAgICAgPEJ1aWxkQWN0aW9uRW50cmllcz4KICAgICAgICAgPEJ1aWxkQWN0aW9uRW50cnkKICAgICAgICAgICAgYnVpbGRGb3JUZXN0aW5nID0gIllFUyIKICAgICAgICAgICAgYnVpbGRGb3JSdW5uaW5nID0gIllFUyIKICAgICAgICAgICAgYnVpbGRGb3JQcm9maWxpbmcgPSAiWUVTIgogICAgICAgICAgICBidWlsZEZvckFyY2hpdmluZyA9ICJZRVMiCiAgICAgICAgICAgIGJ1aWxkRm9yQW5hbHl6aW5nID0gIllFUyI+CiAgICAgICAgICAgIDxCdWlsZGFibGVSZWZlcmVuY2UKICAgICAgICAgICAgICAgQnVpbGRhYmxlSWRlbnRpZmllciA9ICJwcmltYXJ5IgogICAgICAgICAgICAgICBCbHVlcHJpbnRJZGVudGlmaWVyID0gInt7VEFSR0VUfX0iCiAgICAgICAgICAgICAgIEJ1aWxkYWJsZU5hbWUgPSAiVG9kb0FwcC5hcHAiCiAgICAgICAgICAgICAgIEJsdWVwcmludE5hbWUgPSAiVG9kb0FwcCIKICAgICAgICAgICAgICAgUmVmZXJlbmNlZENvbnRhaW5lciA9ICJjb250YWluZXI6VG9kb0FwcC54Y29kZXByb2oiPgogICAgICAgICAgICA8L0J1aWxkYWJsZVJlZmVyZW5jZT4KICAgICAgICAgPC9CdWlsZEFjdGlvbkVudHJ5PgogICAgICA8L0J1aWxkQWN0aW9uRW50cmllcz4KICAgPC9CdWlsZEFjdGlvbj4KICAgPFRlc3RBY3Rpb24KICAgICAgYnVpbGRDb25maWd1cmF0aW9uID0gIkRlYnVnIgogICAgICBzZWxlY3RlZERlYnVnZ2VySWRlbnRpZmllciA9ICJYY29kZS5EZWJ1Z2dlckZvdW5kYXRpb24uRGVidWdnZXIuTExEQiIKICAgICAgc2VsZWN0ZWRMYXVuY2hlcklkZW50aWZpZXIgPSAiWGNvZGUuRGVidWdnZXJGb3VuZGF0aW9uLkxhdW5jaGVyLkxMREIiCiAgICAgIHNob3VsZFVzZUxhdW5jaFNjaGVtZUFyZ3NFbnYgPSAiWUVTIj4KICAgPC9UZXN0QWN0aW9uPgogICA8TGF1bmNoQWN0aW9uCiAgICAgIGJ1aWxkQ29uZmlndXJhdGlvbiA9ICJEZWJ1ZyIKICAgICAgc2VsZWN0ZWREZWJ1Z2dlcklkZW50aWZpZXIgPSAiWGNvZGUuRGVidWdnZXJGb3VuZGF0aW9uLkRlYnVnZ2VyLkxMREIiCiAgICAgIHNlbGVjdGVkTGF1bmNoZXJJZGVudGlmaWVyID0gIlhjb2RlLkRlYnVnZ2VyRm91bmRhdGlvbi5MYXVuY2hlci5MTERCIgogICAgICBsYXVuY2hTdHlsZSA9ICIwIgogICAgICB1c2VDdXN0b21Xb3JraW5nRGlyZWN0b3J5ID0gIk5PIgogICAgICBpZ25vcmVzUGVyc2lzdGVudFN0YXRlT25MYXVuY2ggPSAiTk8iCiAgICAgIGRlYnVnRG9jdW1lbnRWZXJzaW9uaW5nID0gIllFUyIKICAgICAgZGVidWdTZXJ2aWNlRXh0ZW5zaW9uID0gImludGVybmFsIgogICAgICBhbGxvd0xvY2F0aW9uU2ltdWxhdGlvbiA9ICJZRVMiPgogICAgICA8QnVpbGRhYmxlUHJvZHVjdFJ1bm5hYmxlCiAgICAgICAgIHJ1bm5hYmxlRGVidWdnaW5nTW9kZSA9ICIwIj4KICAgICAgICAgPEJ1aWxkYWJsZVJlZmVyZW5jZQogICAgICAgICAgICBCdWlsZGFibGVJZGVudGlmaWVyID0gInByaW1hcnkiCiAgICAgICAgICAgIEJsdWVwcmludElkZW50aWZpZXIgPSAie3tUQVJHRVR9fSIKICAgICAgICAgICAgQnVpbGRhYmxlTmFtZSA9ICJUb2RvQXBwLmFwcCIKICAgICAgICAgICAgQmx1ZXByaW50TmFtZSA9ICJUb2RvQXBwIgogICAgICAgICAgICBSZWZlcmVuY2VkQ29udGFpbmVyID0gImNvbnRhaW5lcjpUb2RvQXBwLnhjb2RlcHJvaiI+CiAgICAgICAgIDwvQnVpbGRhYmxlUmVmZXJlbmNlPgogICAgICA8L0J1aWxkYWJsZVByb2R1Y3RSdW5uYWJsZT4KICAgPC9MYXVuY2hBY3Rpb24+CiAgIDxQcm9maWxlQWN0aW9uCiAgICAgIGJ1aWxkQ29uZmlndXJhdGlvbiA9ICJSZWxlYXNlIgogICAgICBzaG91bGRVc2VMYXVuY2hTY2hlbWVBcmdzRW52ID0gIllFUyIKICAgICAgc2F2ZWRUb29sSWRlbnRpZmllciA9ICIiCiAgICAgIHVzZUN1c3RvbVdvcmtpbmdEaXJlY3RvcnkgPSAiTk8iCiAgICAgIGRlYnVnRG9jdW1lbnRWZXJzaW9uaW5nID0gIllFUyI+CiAgICAgIDxCdWlsZGFibGVQcm9kdWN0UnVubmFibGUKICAgICAgICAgcnVubmFibGVEZWJ1Z2dpbmdNb2RlID0gIjAiPgogICAgICAgICA8QnVpbGRhYmxlUmVmZXJlbmNlCiAgICAgICAgICAgIEJ1aWxkYWJsZUlkZW50aWZpZXIgPSAicHJpbWFyeSIKICAgICAgICAgICAgQmx1ZXByaW50SWRlbnRpZmllciA9ICJ7e1RBUkdFVH19IgogICAgICAgICAgICBCdWlsZGFibGVOYW1lID0gIlRvZG9BcHAuYXBwIgogICAgICAgICAgICBCbHVlcHJpbnROYW1lID0gIlRvZG9BcHAiCiAgICAgICAgICAgIFJlZmVyZW5jZWRDb250YWluZXIgPSAiY29udGFpbmVyOlRvZG9BcHAueGNvZGVwcm9qIj4KICAgICAgICAgPC9CdWlsZGFibGVSZWZlcmVuY2U+CiAgICAgIDwvQnVpbGRhYmxlUHJvZHVjdFJ1bm5hYmxlPgogICA8L1Byb2ZpbGVBY3Rpb24+CiAgIDxBbmFseXplQWN0aW9uCiAgICAgIGJ1aWxkQ29uZmlndXJhdGlvbiA9ICJEZWJ1ZyI+CiAgIDwvQW5hbHl6ZUFjdGlvbj4KICAgPEFyY2hpdmVBY3Rpb24KICAgICAgYnVpbGRDb25maWd1cmF0aW9uID0gIlJlbGVhc2UiCiAgICAgIHJldmVhbEFyY2hpdmVJbk9yZ2FuaXplciA9ICJZRVMiPgogICA8L0FyY2hpdmVBY3Rpb24+CjwvU2NoZW1lPgoiIiIKCgpkZWYgcmVuZGVyKHRlbXBsYXRlOiBzdHIpIC0+IHN0cjoKICAgIG1hcHBpbmcgPSBkaWN0KElEKQogICAgbWFwcGluZ1siREVQTE9ZTUVOVF9UQVJHRVQiXSA9IERFUExPWU1FTlRfVEFSR0VUCiAgICBtYXBwaW5nWyJCVU5ETEVfSUQiXSA9IEJVTkRMRV9JRAogICAgbWFwcGluZ1siRElTUExBWV9OQU1FIl0gPSBESVNQTEFZX05BTUUKICAgIGZvciBrZXksIHZhbHVlIGluIG1hcHBpbmcuaXRlbXMoKToKICAgICAgICB0ZW1wbGF0ZSA9IHRlbXBsYXRlLnJlcGxhY2UoInt7IiArIGtleSArICJ9fSIsIHZhbHVlKQogICAgcmV0dXJuIHRlbXBsYXRlCgoKZGVmIG1haW4oKToKICAgIHBieHByb2ogPSByZW5kZXIoUEJYUFJPSikKICAgIHNjaGVtZSA9IHJlbmRlcihTQ0hFTUUpCgogICAgUFJPSkVDVF9ESVIubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgU0NIRU1FX0RJUi5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCgogICAgKFBST0pFQ1RfRElSIC8gInByb2plY3QucGJ4cHJvaiIpLndyaXRlX3RleHQocGJ4cHJvaiwgZW5jb2Rpbmc9InV0Zi04IikKICAgIChTQ0hFTUVfRElSIC8gIlRvZG9BcHAueGNzY2hlbWUiKS53cml0ZV90ZXh0KHNjaGVtZSwgZW5jb2Rpbmc9InV0Zi04IikKCiAgICAjIOWfuuacrOiHquajgO+8muiKseaLrOWPt+W5s+ihoeOAgeWMheWGheWNoOS9jeespuW3suWFqOmDqOabv+aNogogICAgYXNzZXJ0IHBieHByb2ouY291bnQoInsiKSA9PSBwYnhwcm9qLmNvdW50KCJ9IiksICJwYnhwcm9qIOiKseaLrOWPt+S4jeW5s+ihoSIKICAgIGFzc2VydCAie3siIG5vdCBpbiBwYnhwcm9qIGFuZCAifX0iIG5vdCBpbiBwYnhwcm9qLCAicGJ4cHJvaiDku43mnInmnKrmm7/mjaLljaDkvY3nrKYiCiAgICBhc3NlcnQgInt7IiBub3QgaW4gc2NoZW1lLCAic2NoZW1lIOS7jeacieacquabv+aNouWNoOS9jeespiIKICAgIGFzc2VydCBhbGwobGVuKHYpID09IDI0IGZvciB2IGluIElELnZhbHVlcygpKSwgIuWtmOWcqOmdniAyNCDkvY0gVVVJRCIKICAgIGFzc2VydCBsZW4oc2V0KElELnZhbHVlcygpKSkgPT0gbGVuKElEKSwgIuWtmOWcqOmHjeWkjSBVVUlEIgogICAgYXNzZXJ0IGFsbChzZXQodikgPD0gc2V0KCIwMTIzNDU2Nzg5QUJDREVGIikgZm9yIHYgaW4gSUQudmFsdWVzKCkpLCAiVVVJRCDlkKvpnZ7ljYHlha3ov5vliLblrZfnrKYiCgogICAgcHJpbnQoZiJ3cm90ZSB7UFJPSkVDVF9ESVIgLyAncHJvamVjdC5wYnhwcm9qJ30iKQogICAgcHJpbnQoZiJ3cm90ZSB7U0NIRU1FX0RJUiAvICdUb2RvQXBwLnhjc2NoZW1lJ30iKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""生成 TodoApp.xcodeproj/project.pbxproj 与共享 scheme。
+
+手写 24 位对象 UUID 很容易出错，所以集中在这里生成，改工程结构时重跑本脚本即可。
+"""
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PROJECT_DIR = ROOT / "TodoApp.xcodeproj"
+SCHEME_DIR = PROJECT_DIR / "xcshareddata" / "xcschemes"
+
+DISPLAY_NAME = "今日待办"
+BUNDLE_ID = "com.daytodo.app"
+DEPLOYMENT_TARGET = "16.0"
+
+
+def uid(group: int, n: int) -> str:
+    """2 位组号 + 22 位序号，纯十六进制 24 位，与 Xcode 生成的 UUID 形式一致。"""
+    return f"{group:02X}{n:022X}"
+
+
+ID = {
+    "PROJECT": uid(1, 1),
+    "TARGET": uid(2, 1),
+    "APP_REF": uid(3, 1),
+    "GRP_MAIN": uid(4, 1),
+    "GRP_SRC": uid(4, 2),
+    "GRP_PRODUCTS": uid(4, 3),
+    "FR_APP": uid(5, 1),
+    "FR_MODEL": uid(5, 2),
+    "FR_STORE": uid(5, 3),
+    "FR_LIST": uid(5, 4),
+    "FR_ADD": uid(5, 5),
+    "FR_ASSETS": uid(5, 6),
+    "BF_APP": uid(6, 1),
+    "BF_MODEL": uid(6, 2),
+    "BF_STORE": uid(6, 3),
+    "BF_LIST": uid(6, 4),
+    "BF_ADD": uid(6, 5),
+    "BF_ASSETS": uid(6, 6),
+    "PH_SOURCES": uid(7, 1),
+    "PH_FRAMEWORKS": uid(7, 2),
+    "PH_RESOURCES": uid(7, 3),
+    "CFG_LIST_PROJECT": uid(8, 1),
+    "CFG_LIST_TARGET": uid(8, 2),
+    "CFG_PROJECT_DEBUG": uid(9, 1),
+    "CFG_PROJECT_RELEASE": uid(9, 2),
+    "CFG_TARGET_DEBUG": uid(9, 3),
+    "CFG_TARGET_RELEASE": uid(9, 4),
+}
+
+PBXPROJ = """// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		{{BF_APP}} /* TodoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = {{FR_APP}} /* TodoApp.swift */; };
+		{{BF_MODEL}} /* TodoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = {{FR_MODEL}} /* TodoItem.swift */; };
+		{{BF_STORE}} /* TodoStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = {{FR_STORE}} /* TodoStore.swift */; };
+		{{BF_LIST}} /* TodoListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = {{FR_LIST}} /* TodoListView.swift */; };
+		{{BF_ADD}} /* AddTodoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = {{FR_ADD}} /* AddTodoView.swift */; };
+		{{BF_ASSETS}} /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = {{FR_ASSETS}} /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		{{APP_REF}} /* TodoApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TodoApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		{{FR_APP}} /* TodoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoApp.swift; sourceTree = "<group>"; };
+		{{FR_MODEL}} /* TodoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoItem.swift; sourceTree = "<group>"; };
+		{{FR_STORE}} /* TodoStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoStore.swift; sourceTree = "<group>"; };
+		{{FR_LIST}} /* TodoListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodoListView.swift; sourceTree = "<group>"; };
+		{{FR_ADD}} /* AddTodoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddTodoView.swift; sourceTree = "<group>"; };
+		{{FR_ASSETS}} /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		{{PH_FRAMEWORKS}} /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		{{GRP_MAIN}} = {
+			isa = PBXGroup;
+			children = (
+				{{GRP_SRC}} /* TodoApp */,
+				{{GRP_PRODUCTS}} /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		{{GRP_SRC}} /* TodoApp */ = {
+			isa = PBXGroup;
+			children = (
+				{{FR_APP}} /* TodoApp.swift */,
+				{{FR_MODEL}} /* TodoItem.swift */,
+				{{FR_STORE}} /* TodoStore.swift */,
+				{{FR_LIST}} /* TodoListView.swift */,
+				{{FR_ADD}} /* AddTodoView.swift */,
+				{{FR_ASSETS}} /* Assets.xcassets */,
+			);
+			path = TodoApp;
+			sourceTree = "<group>";
+		};
+		{{GRP_PRODUCTS}} /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				{{APP_REF}} /* TodoApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		{{TARGET}} /* TodoApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = {{CFG_LIST_TARGET}} /* Build configuration list for PBXNativeTarget "TodoApp" */;
+			buildPhases = (
+				{{PH_SOURCES}} /* Sources */,
+				{{PH_FRAMEWORKS}} /* Frameworks */,
+				{{PH_RESOURCES}} /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TodoApp;
+			productName = TodoApp;
+			productReference = {{APP_REF}} /* TodoApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		{{PROJECT}} /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					{{TARGET}} = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = {{CFG_LIST_PROJECT}} /* Build configuration list for PBXProject "TodoApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = {{GRP_MAIN}};
+			productRefGroup = {{GRP_PRODUCTS}} /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				{{TARGET}} /* TodoApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		{{PH_RESOURCES}} /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				{{BF_ASSETS}} /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		{{PH_SOURCES}} /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				{{BF_APP}} /* TodoApp.swift in Sources */,
+				{{BF_MODEL}} /* TodoItem.swift in Sources */,
+				{{BF_STORE}} /* TodoStore.swift in Sources */,
+				{{BF_LIST}} /* TodoListView.swift in Sources */,
+				{{BF_ADD}} /* AddTodoView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		{{CFG_PROJECT_DEBUG}} /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = {{DEPLOYMENT_TARGET}};
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		{{CFG_PROJECT_RELEASE}} /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = {{DEPLOYMENT_TARGET}};
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		{{CFG_TARGET_DEBUG}} /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "{{DISPLAY_NAME}}";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = {{BUNDLE_ID}};
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		{{CFG_TARGET_RELEASE}} /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "{{DISPLAY_NAME}}";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = {{BUNDLE_ID}};
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		{{CFG_LIST_PROJECT}} /* Build configuration list for PBXProject "TodoApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				{{CFG_PROJECT_DEBUG}} /* Debug */,
+				{{CFG_PROJECT_RELEASE}} /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		{{CFG_LIST_TARGET}} /* Build configuration list for PBXNativeTarget "TodoApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				{{CFG_TARGET_DEBUG}} /* Debug */,
+				{{CFG_TARGET_RELEASE}} /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = {{PROJECT}} /* Project object */;
+}
+"""
+
+SCHEME = """<?xml version="1.0" encoding="UTF-8"?>
+<Scheme
+   LastUpgradeVersion = "1500"
+   version = "1.7">
+   <BuildAction
+      parallelizeBuildables = "YES"
+      buildImplicitDependencies = "YES">
+      <BuildActionEntries>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "{{TARGET}}"
+               BuildableName = "TodoApp.app"
+               BlueprintName = "TodoApp"
+               ReferencedContainer = "container:TodoApp.xcodeproj">
+            </BuildableReference>
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      shouldUseLaunchSchemeArgsEnv = "YES">
+   </TestAction>
+   <LaunchAction
+      buildConfiguration = "Debug"
+      selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
+      selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
+      launchStyle = "0"
+      useCustomWorkingDirectory = "NO"
+      ignoresPersistentStateOnLaunch = "NO"
+      debugDocumentVersioning = "YES"
+      debugServiceExtension = "internal"
+      allowLocationSimulation = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "{{TARGET}}"
+            BuildableName = "TodoApp.app"
+            BlueprintName = "TodoApp"
+            ReferencedContainer = "container:TodoApp.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </LaunchAction>
+   <ProfileAction
+      buildConfiguration = "Release"
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      savedToolIdentifier = ""
+      useCustomWorkingDirectory = "NO"
+      debugDocumentVersioning = "YES">
+      <BuildableProductRunnable
+         runnableDebuggingMode = "0">
+         <BuildableReference
+            BuildableIdentifier = "primary"
+            BlueprintIdentifier = "{{TARGET}}"
+            BuildableName = "TodoApp.app"
+            BlueprintName = "TodoApp"
+            ReferencedContainer = "container:TodoApp.xcodeproj">
+         </BuildableReference>
+      </BuildableProductRunnable>
+   </ProfileAction>
+   <AnalyzeAction
+      buildConfiguration = "Debug">
+   </AnalyzeAction>
+   <ArchiveAction
+      buildConfiguration = "Release"
+      revealArchiveInOrganizer = "YES">
+   </ArchiveAction>
+</Scheme>
+"""
+
+
+def render(template: str) -> str:
+    mapping = dict(ID)
+    mapping["DEPLOYMENT_TARGET"] = DEPLOYMENT_TARGET
+    mapping["BUNDLE_ID"] = BUNDLE_ID
+    mapping["DISPLAY_NAME"] = DISPLAY_NAME
+    for key, value in mapping.items():
+        template = template.replace("{{" + key + "}}", value)
+    return template
+
+
+def main():
+    pbxproj = render(PBXPROJ)
+    scheme = render(SCHEME)
+
+    PROJECT_DIR.mkdir(parents=True, exist_ok=True)
+    SCHEME_DIR.mkdir(parents=True, exist_ok=True)
+
+    (PROJECT_DIR / "project.pbxproj").write_text(pbxproj, encoding="utf-8")
+    (SCHEME_DIR / "TodoApp.xcscheme").write_text(scheme, encoding="utf-8")
+
+    # 基本自检：花括号平衡、包内占位符已全部替换
+    assert pbxproj.count("{") == pbxproj.count("}"), "pbxproj 花括号不平衡"
+    assert "{{" not in pbxproj and "}}" not in pbxproj, "pbxproj 仍有未替换占位符"
+    assert "{{" not in scheme, "scheme 仍有未替换占位符"
+    assert all(len(v) == 24 for v in ID.values()), "存在非 24 位 UUID"
+    assert len(set(ID.values())) == len(ID), "存在重复 UUID"
+    assert all(set(v) <= set("0123456789ABCDEF") for v in ID.values()), "UUID 含非十六进制字符"
+
+    print(f"wrote {PROJECT_DIR / 'project.pbxproj'}")
+    print(f"wrote {SCHEME_DIR / 'TodoApp.xcscheme'}")
+
+
+if __name__ == "__main__":
+    main()

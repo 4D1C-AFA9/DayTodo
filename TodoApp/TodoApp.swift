@@ -1,1 +1,10 @@
-aW1wb3J0IFN3aWZ0VUkKCkBtYWluCnN0cnVjdCBUb2RvQXBwOiBBcHAgewogICAgdmFyIGJvZHk6IHNvbWUgU2NlbmUgewogICAgICAgIFdpbmRvd0dyb3VwIHsKICAgICAgICAgICAgVG9kb0xpc3RWaWV3KCkKICAgICAgICB9CiAgICB9Cn0K
+import SwiftUI
+
+@main
+struct TodoApp: App {
+    var body: some Scene {
+        WindowGroup {
+            TodoListView()
+        }
+    }
+}

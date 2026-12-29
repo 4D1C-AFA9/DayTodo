@@ -1,1 +1,21 @@
-aW1wb3J0IEZvdW5kYXRpb24KCi8vLyDkuIDmnaHlvoXlip7kuovpobnjgIIKc3RydWN0IFRvZG9JdGVtOiBJZGVudGlmaWFibGUsIENvZGFibGUsIEVxdWF0YWJsZSB7CiAgICB2YXIgaWQ6IFVVSUQKICAgIHZhciB0aXRsZTogU3RyaW5nCiAgICB2YXIgaXNEb25lOiBCb29sCiAgICB2YXIgY3JlYXRlZEF0OiBEYXRlCgogICAgaW5pdCgKICAgICAgICBpZDogVVVJRCA9IFVVSUQoKSwKICAgICAgICB0aXRsZTogU3RyaW5nLAogICAgICAgIGlzRG9uZTogQm9vbCA9IGZhbHNlLAogICAgICAgIGNyZWF0ZWRBdDogRGF0ZSA9IERhdGUoKQogICAgKSB7CiAgICAgICAgc2VsZi5pZCA9IGlkCiAgICAgICAgc2VsZi50aXRsZSA9IHRpdGxlCiAgICAgICAgc2VsZi5pc0RvbmUgPSBpc0RvbmUKICAgICAgICBzZWxmLmNyZWF0ZWRBdCA9IGNyZWF0ZWRBdAogICAgfQp9Cg==
+import Foundation
+
+/// 一条待办事项。
+struct TodoItem: Identifiable, Codable, Equatable {
+    var id: UUID
+    var title: String
+    var isDone: Bool
+    var createdAt: Date
+
+    init(
+        id: UUID = UUID(),
+        title: String,
+        isDone: Bool = false,
+        createdAt: Date = Date()
+    ) {
+        self.id = id
+        self.title = title
+        self.isDone = isDone
+        self.createdAt = createdAt
+    }
+}

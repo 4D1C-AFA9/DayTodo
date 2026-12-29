@@ -1,1 +1,48 @@
-aW1wb3J0IFN3aWZ0VUkKCi8vLyDmlrDlu7rlvoXlip7nmoTlvLnnqpfjgIIKc3RydWN0IEFkZFRvZG9WaWV3OiBWaWV3IHsKICAgIEBFbnZpcm9ubWVudChcLmRpc21pc3MpIHByaXZhdGUgdmFyIGRpc21pc3MKICAgIEBTdGF0ZSBwcml2YXRlIHZhciB0aXRsZSA9ICIiCgogICAgLy8vIOS/neWtmOWbnuiwg++8jOS8oOWbnuWOu+aOiemmluWwvuepuueZveWQjueahOagh+mimOOAggogICAgbGV0IG9uU2F2ZTogKFN0cmluZykgLT4gVm9pZAoKICAgIHByaXZhdGUgdmFyIHRyaW1tZWRUaXRsZTogU3RyaW5nIHsKICAgICAgICB0aXRsZS50cmltbWluZ0NoYXJhY3RlcnMoaW46IC53aGl0ZXNwYWNlc0FuZE5ld2xpbmVzKQogICAgfQoKICAgIHZhciBib2R5OiBzb21lIFZpZXcgewogICAgICAgIE5hdmlnYXRpb25TdGFjayB7CiAgICAgICAgICAgIEZvcm0gewogICAgICAgICAgICAgICAgU2VjdGlvbigi5b6F5Yqe5YaF5a65IikgewogICAgICAgICAgICAgICAgICAgIFRleHRGaWVsZCgi5L6L5aaC77ya5oqK566A5Y6G5Y+R57uZIEhSIiwgdGV4dDogJHRpdGxlKQogICAgICAgICAgICAgICAgICAgICAgICAub25TdWJtaXQoc2F2ZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAubmF2aWdhdGlvblRpdGxlKCLmlrDlu7rlvoXlip4iKQogICAgICAgICAgICAubmF2aWdhdGlvbkJhclRpdGxlRGlzcGxheU1vZGUoLmlubGluZSkKICAgICAgICAgICAgLnRvb2xiYXIgewogICAgICAgICAgICAgICAgVG9vbGJhckl0ZW0ocGxhY2VtZW50OiAubmF2aWdhdGlvbkJhckxlYWRpbmcpIHsKICAgICAgICAgICAgICAgICAgICBCdXR0b24oIuWPlua2iCIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZGlzbWlzcygpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgVG9vbGJhckl0ZW0ocGxhY2VtZW50OiAubmF2aWdhdGlvbkJhclRyYWlsaW5nKSB7CiAgICAgICAgICAgICAgICAgICAgQnV0dG9uKCLkv53lrZgiLCBhY3Rpb246IHNhdmUpCiAgICAgICAgICAgICAgICAgICAgICAgIC5kaXNhYmxlZCh0cmltbWVkVGl0bGUuaXNFbXB0eSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1bmMgc2F2ZSgpIHsKICAgICAgICBndWFyZCAhdHJpbW1lZFRpdGxlLmlzRW1wdHkgZWxzZSB7IHJldHVybiB9CiAgICAgICAgb25TYXZlKHRyaW1tZWRUaXRsZSkKICAgICAgICBkaXNtaXNzKCkKICAgIH0KfQoKI1ByZXZpZXcgewogICAgQWRkVG9kb1ZpZXcgeyBfIGluIH0KfQo=
+import SwiftUI
+
+/// 新建待办的弹窗。
+struct AddTodoView: View {
+    @Environment(\.dismiss) private var dismiss
+    @State private var title = ""
+
+    /// 保存回调，传回去掉首尾空白后的标题。
+    let onSave: (String) -> Void
+
+    private var trimmedTitle: String {
+        title.trimmingCharacters(in: .whitespacesAndNewlines)
+    }
+
+    var body: some View {
+        NavigationStack {
+            Form {
+                Section("待办内容") {
+                    TextField("例如：把简历发给 HR", text: $title)
+                        .onSubmit(save)
+                }
+            }
+            .navigationTitle("新建待办")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    Button("取消") {
+                        dismiss()
+                    }
+                }
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    Button("保存", action: save)
+                        .disabled(trimmedTitle.isEmpty)
+                }
+            }
+        }
+    }
+
+    private func save() {
+        guard !trimmedTitle.isEmpty else { return }
+        onSave(trimmedTitle)
+        dismiss()
+    }
+}
+
+#Preview {
+    AddTodoView { _ in }
+}

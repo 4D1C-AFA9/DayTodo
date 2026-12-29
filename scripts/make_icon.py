@@ -1,1 +1,76 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiLnlJ/miJAgMTAyNHgxMDI0IOeahCBBcHAg5Zu+5qCH77yI6JOd6Imy5riQ5Y+Y5bqVICsg55m96Imy5b6F5Yqe5Y2h54mH77yJ44CCCgrlj6rpnIDov5DooYzkuIDmrKHvvIzkuqfnianlhpnlhaUgQXNzZXRzLnhjYXNzZXRzL0FwcEljb24uYXBwaWNvbnNldC9BcHBJY29uLnBuZ+OAggoiIiIKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpmcm9tIFBJTCBpbXBvcnQgSW1hZ2UsIEltYWdlRHJhdwoKU0laRSA9IDEwMjQKVE9QID0gKDM3LCA5OSwgMjM1KSAgICAgICMg6JOdCkJPVFRPTSA9ICg5OSwgMTAyLCAyNDEpICAjIOmdm+iTnQoKQUNDRU5UID0gKDM3LCA5OSwgMjM1KQpNVVRFRCA9ICgyMDMsIDIxMywgMjI1KQoKCmRlZiB2ZXJ0aWNhbF9ncmFkaWVudChzaXplLCB0b3AsIGJvdHRvbSk6CiAgICBpbWcgPSBJbWFnZS5uZXcoIlJHQiIsIChzaXplLCBzaXplKSkKICAgIHBpeGVscyA9IGltZy5sb2FkKCkKICAgIGZvciB5IGluIHJhbmdlKHNpemUpOgogICAgICAgIHQgPSB5IC8gKHNpemUgLSAxKQogICAgICAgIGNvbG9yID0gdHVwbGUocm91bmQodG9wW2ldICsgKGJvdHRvbVtpXSAtIHRvcFtpXSkgKiB0KSBmb3IgaSBpbiByYW5nZSgzKSkKICAgICAgICBmb3IgeCBpbiByYW5nZShzaXplKToKICAgICAgICAgICAgcGl4ZWxzW3gsIHldID0gY29sb3IKICAgIHJldHVybiBpbWcKCgpkZWYgZHJhd19jYXJkKGRyYXcpOgogICAgIyDnmb3oibLlnIbop5LljaHniYcKICAgIGRyYXcucm91bmRlZF9yZWN0YW5nbGUoKDE1MCwgMTUwLCA4NzQsIDg3NCksIHJhZGl1cz0xODAsIGZpbGw9KDI1NSwgMjU1LCAyNTUpKQoKICAgIHJvd3MgPSBbKDMyMCwgVHJ1ZSwgNzcwKSwgKDUwMCwgRmFsc2UsIDc0NSksICg2ODAsIEZhbHNlLCA3MDApXQogICAgZm9yIGN5LCBkb25lLCBiYXJfcmlnaHQgaW4gcm93czoKICAgICAgICBjeCA9IDMwMAogICAgICAgIHIgPSA1OAogICAgICAgIGlmIGRvbmU6CiAgICAgICAgICAgIGRyYXcuZWxsaXBzZSgoY3ggLSByLCBjeSAtIHIsIGN4ICsgciwgY3kgKyByKSwgZmlsbD1BQ0NFTlQpCiAgICAgICAgICAgIGRyYXcubGluZSgKICAgICAgICAgICAgICAgIFsoY3ggLSAyNiwgY3kgKyAyKSwgKGN4IC0gNiwgY3kgKyAyNCksIChjeCArIDMwLCBjeSAtIDIyKV0sCiAgICAgICAgICAgICAgICBmaWxsPSgyNTUsIDI1NSwgMjU1KSwKICAgICAgICAgICAgICAgIHdpZHRoPTE4LAogICAgICAgICAgICAgICAgam9pbnQ9ImN1cnZlIiwKICAgICAgICAgICAgKQogICAgICAgIGVsc2U6CiAgICAgICAgICAgIGRyYXcuZWxsaXBzZSgKICAgICAgICAgICAgICAgIChjeCAtIHIsIGN5IC0gciwgY3ggKyByLCBjeSArIHIpLAogICAgICAgICAgICAgICAgb3V0bGluZT1BQ0NFTlQsCiAgICAgICAgICAgICAgICB3aWR0aD0xNiwKICAgICAgICAgICAgKQogICAgICAgIGJhcl9sZWZ0ID0gY3ggKyByICsgNDQKICAgICAgICBkcmF3LnJvdW5kZWRfcmVjdGFuZ2xlKAogICAgICAgICAgICAoYmFyX2xlZnQsIGN5IC0gMTUsIGJhcl9yaWdodCwgY3kgKyAxNSksCiAgICAgICAgICAgIHJhZGl1cz0xNSwKICAgICAgICAgICAgZmlsbD1BQ0NFTlQgaWYgZG9uZSBlbHNlIE1VVEVELAogICAgICAgICkKCgpkZWYgbWFpbigpOgogICAgcm9vdCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQucGFyZW50CiAgICBvdXQgPSAoCiAgICAgICAgcm9vdAogICAgICAgIC8gIlRvZG9BcHAiCiAgICAgICAgLyAiQXNzZXRzLnhjYXNzZXRzIgogICAgICAgIC8gIkFwcEljb24uYXBwaWNvbnNldCIKICAgICAgICAvICJBcHBJY29uLnBuZyIKICAgICkKICAgIGltZyA9IHZlcnRpY2FsX2dyYWRpZW50KFNJWkUsIFRPUCwgQk9UVE9NKQogICAgZHJhdyA9IEltYWdlRHJhdy5EcmF3KGltZykKICAgIGRyYXdfY2FyZChkcmF3KQogICAgaW1nLnNhdmUob3V0LCAiUE5HIikKICAgIHByaW50KGYid3JvdGUge291dH0gKHtvdXQuc3RhdCgpLnN0X3NpemV9IGJ5dGVzKSIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""生成 1024x1024 的 App 图标（蓝色渐变底 + 白色待办卡片）。
+
+只需运行一次，产物写入 Assets.xcassets/AppIcon.appiconset/AppIcon.png。
+"""
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+SIZE = 1024
+TOP = (37, 99, 235)      # 蓝
+BOTTOM = (99, 102, 241)  # 靛蓝
+
+ACCENT = (37, 99, 235)
+MUTED = (203, 213, 225)
+
+
+def vertical_gradient(size, top, bottom):
+    img = Image.new("RGB", (size, size))
+    pixels = img.load()
+    for y in range(size):
+        t = y / (size - 1)
+        color = tuple(round(top[i] + (bottom[i] - top[i]) * t) for i in range(3))
+        for x in range(size):
+            pixels[x, y] = color
+    return img
+
+
+def draw_card(draw):
+    # 白色圆角卡片
+    draw.rounded_rectangle((150, 150, 874, 874), radius=180, fill=(255, 255, 255))
+
+    rows = [(320, True, 770), (500, False, 745), (680, False, 700)]
+    for cy, done, bar_right in rows:
+        cx = 300
+        r = 58
+        if done:
+            draw.ellipse((cx - r, cy - r, cx + r, cy + r), fill=ACCENT)
+            draw.line(
+                [(cx - 26, cy + 2), (cx - 6, cy + 24), (cx + 30, cy - 22)],
+                fill=(255, 255, 255),
+                width=18,
+                joint="curve",
+            )
+        else:
+            draw.ellipse(
+                (cx - r, cy - r, cx + r, cy + r),
+                outline=ACCENT,
+                width=16,
+            )
+        bar_left = cx + r + 44
+        draw.rounded_rectangle(
+            (bar_left, cy - 15, bar_right, cy + 15),
+            radius=15,
+            fill=ACCENT if done else MUTED,
+        )
+
+
+def main():
+    root = Path(__file__).resolve().parent.parent
+    out = (
+        root
+        / "TodoApp"
+        / "Assets.xcassets"
+        / "AppIcon.appiconset"
+        / "AppIcon.png"
+    )
+    img = vertical_gradient(SIZE, TOP, BOTTOM)
+    draw = ImageDraw.Draw(img)
+    draw_card(draw)
+    img.save(out, "PNG")
+    print(f"wrote {out} ({out.stat().st_size} bytes)")
+
+
+if __name__ == "__main__":
+    main()
