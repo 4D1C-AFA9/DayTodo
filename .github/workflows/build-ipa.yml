@@ -11,8 +11,9 @@ on:
 
 jobs:
   build:
-    # 如该标签未来被 GitHub 下线，改成 macos-latest 即可
-    runs-on: macos-15
+    # macos-15 的 arm64 机器资源紧张，排队超过 15 分钟会被 GitHub 自动取消；
+    # macos-latest 目前指向 macOS 26（arm64），容量更充足。
+    runs-on: macos-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
