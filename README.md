@@ -83,7 +83,7 @@ DayTodo/
 
 - **编译报错**：把 Actions 日志里的红色段落发给我，我来改工程。
 - **Actions 没有触发**：默认分支不是 main/master 时不会自动触发，手动 `Run workflow` 即可。
-- **`macos-15` 不可用**：把 `.github/workflows/build-ipa.yml` 里的 `runs-on: macos-15` 改成 `runs-on: macos-latest`。
+- **job 被取消、没有执行任何步骤**：`macos-15` 的 arm64 机器资源紧张，排队超过 15 分钟 GitHub 会自动取消。工作流已改用 `runs-on: macos-latest`（当前指向 macOS 26）；若还是排队很久，重新 Run workflow 再试即可。
 - **能改名字和内容吗**：改 `scripts/gen_xcode_project.py` 里的 `DISPLAY_NAME`（App 名）和 `BUNDLE_ID`（可换成自己的，如 `com.yourname.daytodo`），然后重新运行脚本；界面文字都在 `TodoApp/` 里的 Swift 文件。改完后重新 push 即可。
 - **有 Mac 的话**：用 Xcode 打开 `TodoApp.xcodeproj`，`Signing & Capabilities → Team` 选自己的 Apple ID，连接 iPhone 直接运行；或 `xcodebuild archive` 后用 Xcode Organizer 导出带签名的 IPA。
 
